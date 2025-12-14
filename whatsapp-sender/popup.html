@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>MOHAMED</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; width: 320px; padding: 16px; background: #f9f9f9; color: #333; }
+    h4 { margin-bottom: 12px; text-align: center; color: #00695c; }
+    textarea, input { width: 100%; margin-bottom: 12px; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+    button { width: 100%; padding: 10px; background: #00695c; color: #fff; border: none; border-radius: 6px; font-size: 15px; cursor: pointer; transition: background 0.3s; }
+    button:hover { background: #004d40; }
+    #progress-container { width: 100%; background: #e0e0e0; border-radius: 6px; margin-top: 12px; height: 10px; overflow: hidden; }
+    #progress-bar { height: 100%; width: 0%; background: #00695c; transition: width 0.3s ease; }
+    small { display: block; margin-top: 10px; text-align: center; color: #777; }
+  </style>
+</head>
+<body>
+  <h4> BY MOHAMED</h4>
+  <textarea id="numbers" rows="5" placeholder="اكتب رقم دولي في كل سطر بدون +"></textarea>
+  <textarea id="message" rows="4" placeholder="نص الرسالة"></textarea>
+  <input id="delay" type="number" min="3" value="8" placeholder="تأخير (ثواني)" />
+  <button id="start">بدء الإرسال</button>
+  <div id="progress-container"><div id="progress-bar"></div></div>
+  <small id="status">جاهز للإرسال</small>
+  <script src="popup.js"></script>
+</body>
+</html>

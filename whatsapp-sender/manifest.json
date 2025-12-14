@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp  Sender",
+  "version": "1.2.0",
+  "description": "إرسال رسالة واتساب لأرقام متعددة عبر WhatsApp Web مع تقدم وتقرير",
+  "permissions": ["tabs", "storage", "downloads", "alarms", "notifications", "scripting"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "action": {
+  "default_popup": "popup.html",
+  "default_icon": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+},
+"icons": {
+  "16": "icon16.png",
+  "48": "icon48.png",
+  "128": "icon128.png"
+}, 
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
